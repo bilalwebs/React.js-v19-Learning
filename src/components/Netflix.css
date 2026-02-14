@@ -1,0 +1,29 @@
+.card-heading {
+  margin-bottom: 3rem;
+}
+.card {
+  list-style-type: none;
+}
+img {
+  width: 100%;
+}
+.card-content {
+  padding: 1.2rem 1rem;
+  flex-direction: column;
+  gap: 15px;
+  display: flex;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 100%;
+}
+.super_hit{
+  background-color: red;
+}
+.average{
+  background-color: green;
+}
+.rating{
+  padding: 0.3rem 1.8rem;
+  margin-left: 1.2rem;
+  border-radius: 100rem;
+  color: #000;
+}
