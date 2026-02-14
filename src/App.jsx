@@ -7,6 +7,7 @@
 // import "./components/Netflix.css"
 // import { NetflixSeriesCard } from "./components/NetflixSeriesCard";
 
+import Controlled from "./components/Controlled";
 import Counter from "./hooks/useState";
 import CounterChallenge from "./hooks/useState/Challenge";
 
@@ -75,7 +76,8 @@ export const App = () => {
       {/* <Todo /> */}
       {/* <ShortCircuit /> */}
       {/* <Counter /> */}
-      <CounterChallenge />
+      {/* <CounterChallenge /> */}
+      <Controlled />
     </>
   );
 };
