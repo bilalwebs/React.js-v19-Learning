@@ -7,9 +7,11 @@
 // import "./components/Netflix.css"
 // import { NetflixSeriesCard } from "./components/NetflixSeriesCard";
 
-import Controlled from "./components/Controlled";
-import Counter from "./hooks/useState";
-import CounterChallenge from "./hooks/useState/Challenge";
+import UseEffectReact from "./hooks/UseEffect";
+
+// import Controlled from "./components/Controlled";
+// import Counter from "./hooks/useState";
+// import CounterChallenge from "./hooks/useState/Challenge";
 
 // import ParentContainer from "./components/LiftStateUp";
 // import LiftStateUp from "./components/LiftStateUp";
@@ -77,7 +79,8 @@ export const App = () => {
       {/* <ShortCircuit /> */}
       {/* <Counter /> */}
       {/* <CounterChallenge /> */}
-      <Controlled />
+      {/* <Controlled /> */}
+      <UseEffectReact />
     </>
   );
 };
